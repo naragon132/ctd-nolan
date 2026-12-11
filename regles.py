@@ -193,4 +193,10 @@ creer_defense("sentinel", nom="Cyber Sentinel",
               cadence=2, couleur="blanc",
               forme="tourelle")
 
+creer_amelioration("sentinel", "A",
+                   nom="Tir rapide", prix=50, cadence=1)
+
+creer_amelioration("sentinel", "B",
+                   nom="Puissance", prix=45, degats=5)
+
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
