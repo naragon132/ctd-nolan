@@ -188,4 +188,9 @@ def vague(numero):
 # creer_paquet("cheval", nom="Cheval de Troie", vie=80, vitesse=90, attaque=4, recompense=12, couleur="rose", forme="bombe")
 
 
+creer_defense("sentinel", nom="Cyber Sentinel",
+              prix=80, degats=12, portee=160,
+              cadence=2, couleur="blanc",
+              forme="tourelle")
+
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
