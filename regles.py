@@ -31,7 +31,7 @@ plein_ecran = True          # True : le jeu s'ouvre en plein écran ; False : da
 credits_depart = 200        # crédits pour acheter tes premières défenses
 vie_serveur = 30            # si elle tombe à 0, le serveur est compromis
 nombre_vagues = 0          # vagues à tenir pour gagner (0 = mode survie : vagues sans fin, record à battre)
-difficulte = "normal"       # "facile", "normal", "difficile" ou "tres difficile" (un record pour chaque niveau)
+difficulte = "facile"       # "facile", "normal", "difficile" ou "tres difficile" (un record pour chaque niveau)
 survie_renfort = 15         # mode survie : % de vie gagné par les paquets à chaque vague
 delai_entre_paquets = 0.8   # secondes entre deux paquets d'une vague
 
@@ -223,5 +223,38 @@ creer_amelioration("sentinel", "B",
 creer_paquet("chiffre", nom="Paquet chiffré",
              vie=80, vitesse=90, attaque=4, recompense=12,
              couleur="rose", forme="cadenas")
+
+creer_defense("guardian", nom="Cyber Guardian",
+              prix=70, degats=15, portee=170,
+              cadence=2, couleur="violet",
+              forme="tourelle")
+
+creer_amelioration("guardian", "A",
+                   nom="Puissance", prix=50, degats=10)
+
+creer_amelioration("guardian", "B",
+                   nom="Vitesse", prix=50, cadence=1)
+
+creer_defense("guardian", nom="Cyber Guardian",
+              prix=70, degats=15, portee=170,
+              cadence=2, couleur="violet",
+              forme="tourelle")
+
+creer_amelioration("guardian", "A",
+                   nom="Puissance", prix=50, degats=10)
+
+creer_amelioration("guardian", "B",
+                   nom="Vitesse", prix=50, cadence=1)
+
+creer_defense("guardian", nom="Cyber Guardian",
+              prix=70, degats=15, portee=170,
+              cadence=2, couleur="violet",
+              forme="tourelle")
+
+creer_amelioration("guardian", "A",
+                   nom="Puissance", prix=50, degats=10)
+
+creer_amelioration("guardian", "B",
+                   nom="Vitesse", prix=50, cadence=1)
 
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
